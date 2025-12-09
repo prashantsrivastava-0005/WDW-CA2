@@ -1,0 +1,67 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+nav {
+    background: rgb(2, 124, 255);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-text, .heading {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.about-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+}
+
+.skills-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px;
+}
+
+.card {
+    border: 1px solid black;
+    padding: 15px;
+    width: 150px;
+    background: #f0f0f0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    margin: auto;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    background: rgb(1, 22, 250);
+    color: white;
+    border: none;
+    padding: 8px;
+}
